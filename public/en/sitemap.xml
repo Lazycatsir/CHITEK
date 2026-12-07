@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://en.chitek-inno.com/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://en.chitek-inno.com/about/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://en.chitek-inno.com/contact/</loc>
@@ -27,6 +27,14 @@
   <url>
     <loc>https://en.chitek-inno.com/news/apf-industry-practitioner-2026/</loc>
     <lastmod>2026-10-15</lastmod>
+  </url>
+  <url>
+    <loc>https://en.chitek-inno.com/news/apfc-panel-generator-supply-svg/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://en.chitek-inno.com/news/arc-furnace-flicker-harmonics-svg-ahf/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://en.chitek-inno.com/news/bess-harmonic-resonance/</loc>
@@ -183,6 +191,10 @@
   <url>
     <loc>https://en.chitek-inno.com/news/ups-harmonic-mitigation-ai-data-center-300a/</loc>
     <lastmod>2026-10-26</lastmod>
+  </url>
+  <url>
+    <loc>https://en.chitek-inno.com/news/vfd-harmonics-hospitals-ahf-sizing-mri-hvac/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://en.chitek-inno.com/news/voltage-unbalance-causes-and-mitigation/</loc>

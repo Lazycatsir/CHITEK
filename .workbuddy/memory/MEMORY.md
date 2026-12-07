@@ -41,8 +41,10 @@
 | 营销选型器 | `public/pq-selector/`（10-26 起**手工维护**，生成器有 `--force` 守卫） | §13-D §19-C | `_check_pq_machines.js` |
 | Contact / Solutions | Contact `Send Message` = WhatsApp（必须 `<a data-wa-link>`）；Solutions 5 语 hub + 6 子页 | §5 | — |
 | 性能 / 资产 / 字体子集 | 10-26 八项 + **10-30 二轮**（响应式变体接线：新闻卡 srcset、solution 卡/`about-bg` 去 xl 原图档、`index-products-bg-1440w`、360 预热整圈→±4 帧+交互触达）；`public` 约 120MB（spin 88MB） | §16.3 §19-C §21、逐日 10-30 | `_perf_audit_now.js`、`_check_spin_drag.js`、`_audit_assets.py` |
-| sitemap 5 份 | `node _gen_sitemap.mjs`：zh 56 / en 80 / es 56 / pt 14 / ar 56，**每份只含自己 host** | §21 | `_check_sitemap_split.mjs` |
+| sitemap 5 份 | `node _gen_sitemap.mjs`：zh 56 / en 89 / es 56 / pt 14 / ar 56，**每份只含自己 host** | §21 | `_check_sitemap_split.mjs` |
+| 新增英文新闻（en-only） | 源池 `E:/GEO/scraping/ytelect_blog/optimized`（340 篇 S*.md）→ `_gen_en_news_batch.py`（LF 行尾、`alternateLangs={['en']}`、json 转义）→ `_extract_all_news.py --allow-partial` | 逐日 12-07 | `_verify_news_i18n.py --http http://localhost:4399` |
 | 印刷画册 | 源 `E:\video\html2doc\templates\datasheet-{en,zh}-catalog.html`（别手改 public 拷贝） | §21、逐日 10-29 | `_check_prule.js`、`_check_specalign_final.js` |
+| flyer 宣传册 → 英文站 news 跨页 | `src/components/flyer/`、**4 个** `*-brochure.astro`；生成器 `_gen_flyer_news.py`（`--probe` / `--only <stem>`；**要带 PIL 的解释器** `~/.workbuddy/binaries/python/envs/default/Scripts/python.exe`） | 逐日 11-10、11-18 | `_check_flyer_news.js` |
 
 ## 高频硬钉子（踩过就疼，别问为什么）
 - ASVG 价格 = AHF 同档 **−20**；SVG = kvar 价表（400V/480V 两套）；`sic-ultra-svg` = `anti-pollution-svg` ×2。改完必跑 `_gen_sku_ledger.py` 重建三本台账。
