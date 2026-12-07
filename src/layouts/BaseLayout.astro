@@ -50,7 +50,7 @@ const preloadFont = lang === 'ar'
    注：contact 页 2026-10-27 起只保留 LinkedIn / YouTube / Facebook 三图标（删掉 Twitter、Instagram），
    Facebook 已接真实主页（本数组第 3 项），不再有 data-social-temp 占位。改账号需同时更新此数组 + Footer + contact 五语。 */
 const SOCIAL_PROFILES = [
-  'https://www.linkedin.com/in/yongkai-li/',
+  'https://www.linkedin.com/in/molly-peng-951387358/',
   'https://www.youtube.com/@CHITEKNewEnergyTechnology',
   'https://www.facebook.com/profile.php?id=61579260405315',
 ];
@@ -64,7 +64,7 @@ const organizationSchema = {
   description: 'Leading manufacturer of low-voltage power quality solutions — Active Harmonic Filter (AHF) and Static Var Generator (SVG).',
   contactPoint: {
     '@type': 'ContactPoint',
-    telephone: '+86-18818994346',
+    telephone: lang === 'en' ? '+86-18583176587' : '+86-18818994346',
     contactType: 'sales',
     availableLanguage: ['English', 'Portuguese', 'Spanish', 'Arabic', 'Chinese'],
   },

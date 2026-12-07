@@ -28,6 +28,7 @@
 - **阻塞**：邮箱 + 公司地址（隐私政策 / Footer / 死链修复全靠它）。站内主邮箱 `leo.li@chitek-inno.com`。
 - SEO 铁律（10-14）：Google 收录基准 = **移动版** → 移动版缺的内容/内链/schema = 没有；tab 文字照收，「点击后 JS 拉取」的不收；CWV 只看移动端。**Bing 设备无关单一索引**；**AI 爬虫不执行 JS**。「seo 骨架 html」= `docs/SEO_GEO_FRAMEWORK.html`，**不是** `docs/seo-skeleton/`。
 - 品牌橙 `#EA511E`（dark `#C43B13` / light `#EA724E`）；各页自带色板 10-10 **有意未统一**；Logo = `public/assets/images/logo.webp`；公司中文名 = **深圳市启点新能源科技有限公司**。
+- **联系方式口径（2026-12-07 起）**：**手机/WhatsApp 按语言分档** —— en `+86 18583176587`（`8618583176587`）｜zh `+86 19020586646`（`8619020586646`）｜es/pt/ar `+86 18818994346`（`8618818994346`）；**邮箱全站统一 `yue.peng@chitek-inno.com`**（含 5 语 products 左侧 Contact Us 卡、各语 contact 页、Sidebar）；`public/pq-selector/` 的 `salesRecipientEmail` 与 RFQ mailto 仍是 `leo.li@`（未定）。分支点 = `Sidebar.astro`（`PHONE` 表）、`Footer.astro`（`WA_PHONE` 表）、`BaseLayout.astro`（JSON-LD 仅 en 走新号）。Footer 座机 `0755-23596807` 五语一致，不动。
 - 🔒 **已裁定全表**（站点结构 / 视觉·首页 / 产品页与 SKU）= DETAIL **§20-A~C**。改「看着像 bug」的地方前先查表，表里有的就是用户裁决过的口径，**别重新提议**。
 
 ## 索引：每块去哪查、怎么回归
