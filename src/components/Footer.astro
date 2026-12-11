@@ -65,9 +65,8 @@ const servicesHref = prefix + '/services';
 // 解决方案汇总页（5 语言均有：/solutions、/en/solutions …）
 const solutionsHref = prefix + '/solutions';
 const newsHref = prefix + '/news';
-// Subscribe 按钮改为跳转 WhatsApp（号码与 Sidebar 同源：en 用新号，zh 用上一版号，es/pt/ar 用国际号）
-const WA_PHONE = { en: '8618583176587', zh: '8619020586646' };
-const waPhone = WA_PHONE[lang] || '8618818994346';
+// Subscribe 按钮改为跳转 WhatsApp（号码与 Sidebar 同源：中文用国内号，其余语种统一新号）
+const waPhone = lang === 'zh' ? '8619020586646' : '8618583176587';
 const waHref = `https://wa.me/${waPhone}`;
 ---
 <footer class="bg-footer-bg text-white" id="footer">

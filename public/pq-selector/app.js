@@ -106,7 +106,7 @@ const roadmapItems = [
   "Automatic quotation generation"
 ];
 
-const salesRecipientEmail = "leo.li@chitek-inno.com";
+const salesRecipientEmail = "molly.peng@chitek-inno.com";
 
 const datasheetLibrary = {
   ahf: {

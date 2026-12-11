@@ -4,14 +4,13 @@ export interface Props {
 }
 const { lang = 'en' } = Astro.props;
 const isRtl = lang === 'ar';
-// [语言差异] 英文用新号码，中文沿用上一版号码，es/pt/ar 保持原号码
+// [语言差异] 中文沿用上一版号码，其余语种统一新号码
 const PHONE = {
-  en: { text: '+86 18583176587', href: '+8618583176587' },
   zh: { text: '+86 19020586646', href: '+8619020586646' },
 };
-const { text: phone, href: phoneHref } = PHONE[lang] || { text: '+86 18818994346', href: '+8618818994346' };
+const { text: phone, href: phoneHref } = PHONE[lang] || { text: '+86 18583176587', href: '+8618583176587' };
 // [语言差异] 邮箱全站统一为 yue.peng（2026-12-07），不再按语言分支
-const email = 'yue.peng@chitek-inno.com';
+const email = 'molly.peng@chitek-inno.com';
 ---
 <div class:list={[
   "sidebar-wrapper fixed top-[75%] -translate-y-1/2 z-[9999] flex flex-col bg-brand-orange shadow-lg overflow-hidden w-[50px] hover:w-[250px] transition-all duration-300 group",
